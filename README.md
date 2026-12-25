@@ -36,5 +36,5 @@ Ferramentas
 
 Contato
 
-• LinkedIn: linkedin.com
+• LinkedIn: https://www.linkedin.com/in/marlonboeing
 • E-mail: marlongmboeing@gmail.com
