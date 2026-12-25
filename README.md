@@ -1,85 +1,40 @@
-# Olá, eu sou Marlon Boeing 👋
+Olá, eu sou Marlon Boeing
 
-Profissional com experiência em gestão administrativa, comercial e operacional, atuando com análise de custos, rentabilidade, planejamento, indicadores de desempenho e tomada de decisão.
+Profissional com experiência em gestão operacional, administrativa e comercial, atuando com compras e suprimentos, controle de estoque, custos, prazos, processos e acompanhamento de indicadores.
+Utilizo Excel Avançado, Power BI, Power Query e SQL como ferramentas práticas para organizar controles, auditar divergências entre registros, acompanhar produtividade e apoiar decisões em PCP, Logística e Operações.
 
-Atualmente direciono minha carreira para as áreas de Business Intelligence, Planejamento, Controladoria e Analytics, desenvolvendo projetos práticos em Excel, SQL e Power BI voltados à transformação de dados em informações estratégicas.
+Formação e Certificação
 
-## Formação
+• MBA em Gerenciamento de Projetos — SENAI Curitiba
+• Tecnólogo em Gestão Comercial e Gestão de Pessoas — UNINTER
+• Professional Scrum Master I (PSM I) — Scrum.org
 
-* MBA em Gerenciamento de Projetos – SENAI
-* Tecnólogo em Gestão Comercial e Gestão de Pessoas – UNINTER
-* Professional Scrum Master™ I (PSM I)
+Portfólio Aplicado a Operações, Processos e Custos
 
----
 
-# Portfólio de Projetos
+1. Análise de Rentabilidade de Produtos Industriais (Excel)
 
-## 🚖 Mobilidade Urbana: Da Análise Operacional ao Business Intelligence
+Avaliação de volume vendido, receita anual, margem de contribuição e participação por item industrial (Bobina de Ignição, CDI e Regulador de Voltagem), com Tabelas Dinâmicas e painel gerencial.
+• Repositório: github.com
 
-Projeto desenvolvido a partir de dados reais de operação, com foco na identificação de padrões de demanda, faturamento, ticket médio, produtividade e comportamento operacional.
+2. Análise Operacional, Custos e Conciliação de Dados (SQL, Excel e Power BI)
 
-### Fase 1 – Análise Exploratória em Excel
+Análise de operação real com foco em demanda por faixa horária, custo por quilômetro rodado (CPK), depreciação de ativos e validação cruzada entre SQL e Excel para eliminar divergências de registro.
+• Fase 1 (Excel, SQL e auditoria de dados): github.com
+• Fase 2 (Dashboards no Power BI): github.com
 
-Objetivos:
+3. ERP Multifuncional + Power BI (em desenvolvimento)
 
-* Análise de demanda por período
-* Faturamento por faixa horária
-* Ticket médio
-* Indicadores operacionais
-* Construção de KPIs e Tabelas Dinâmicas
+Modelagem parametrizável voltada a Indústria, Varejo e Serviços, conectando compras e fornecedores, produtos e insumos, fichas técnicas (BOM), produção, estoque, manutenção e vendas, com foco em capacidade produtiva, gargalos operacionais e planejamento de compras. Publicação prevista após conclusão das validações finais.
 
-🔗 Projeto:
-https://github.com/marlongmboeing-glitch/projeto-analise-mobilidade-urbana 
+Ferramentas
 
-### Fase 2 – Business Intelligence com Power BI
+• Excel Avançado (Tabelas Dinâmicas, PROCV, Power Query)
+• Power BI e DAX
+• SQL (SQLite)
+• Sistemas ERP, Controle de Custos, Estoque e KPIs
 
-Evolução da análise realizada em Excel para ambiente de BI.
+Contato
 
-Objetivos:
-
-* Dashboards executivos
-* Visualização gerencial
-* Indicadores estratégicos
-* Apoio à tomada de decisão
-
-🔗 Projeto:
-https://github.com/marlongmboeing-glitch/powerbi-business-intelligence-mobilidade-urbana
-
----
-
-## 📊 Análise de Rentabilidade de Produtos
-
-Projeto desenvolvido para análise de margem de contribuição, faturamento, participação de receita e rentabilidade de produtos industriais.
-
-Principais análises:
-
-* Receita anual
-* Margem de contribuição
-* Participação no faturamento
-* Participação na margem
-* Dashboard Gerencial
-
-🔗 Projeto:
-https://github.com/marlongmboeing-glitch/analise-rentabilidade-produtos-excel
-
----
-
-## 🛠️ Ferramentas
-
-* Excel Avançado
-* SQL
-* Power BI
-* Power Query
-* Modelagem de Dados
-* Indicadores e KPIs
-* Planejamento e Controladoria
-
----
-
-## Contato
-
-LinkedIn:
-linkedin.com/in/marlonboeing
-
-E-mail:
-[marlongmboeing@gmail.com](mailto:marlongmboeing@gmail.com)
+• LinkedIn: linkedin.com
+• E-mail: marlongmboeing@gmail.com
